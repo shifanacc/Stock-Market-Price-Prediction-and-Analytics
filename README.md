@@ -8,6 +8,12 @@ The project combines data preprocessing, exploratory data analysis, feature engi
 
 The final solution provides real-time stock price predictions using an automated machine learning pipeline and a user-friendly web interface.
 
+## Live Application
+
+**Launch StockVision AI**
+
+https://stock-market-price-prediction-and-analytics-lhf22gnrerul2rcx9h.streamlit.app/
+
 ---
 
 ## Objectives
@@ -165,9 +171,3 @@ StockVision-AI/
 This project demonstrates how Machine Learning Regression techniques can be applied to stock market forecasting. By integrating data preprocessing, predictive modeling, automated pipelines, and Streamlit deployment, the solution provides a complete end-to-end workflow for stock price prediction and financial data analysis.
 
 ---
-
-## Author
-
-**Shifana CC**
-
-Aspiring Data Analyst | Machine Learning Enthusiast
